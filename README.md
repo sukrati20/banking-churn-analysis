@@ -75,7 +75,7 @@ Project Structure
 │   └── 01_churn_analysis.sql       # Country, status, and age group aggregations
 ├── powerbi/
 │   └── churn_dashboard.pbix        # Interactive Power BI dashboard
-├── dashboard_screenshot.png        # Screenshot of the finished Power BI dashboard
+├── dashboard_screenshot.png.png        # Screenshot of the finished Power BI dashboard
 └── README.md
 
 How to View / Reproduce
@@ -88,7 +88,7 @@ Open powerbi/churn_dashboard.pbix in Power BI Desktop to interact with the live 
 ### Step 3: Link Your Dashboard Screenshot
 1. Rename the dashboard screenshot you already took to **`dashboard_screenshot.png`**.
 2. Put that screenshot in the **exact same folder** as your **`README.md`** file.
-   *(Because the content above already says `![Dashboard Preview](dashboard_screenshot.png)`, GitHub will automatically display your dashboard image inside the README when you upload them together!)*
+   *(Because the content above already says `![Dashboard Preview](dashboard_screenshot.png.png)`, GitHub will automatically display your dashboard image inside the README when you upload them together!)*
 
 <ElicitationsGroup message="Let me know once your README.md is saved, or if you need help with the next step:">
   <Elicitation label="It saved as README.md.txt" query="My file saved as README.md.txt instead of README.md—how do I fix it?"/>
