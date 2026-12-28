@@ -37,20 +37,7 @@ Churn Rate = DIVIDE([Churned Customers], [Total Customers], 0)
 Deposits at Risk = CALCULATE(SUM('Data'[Balance]), 'Data'[Exited] = 1)
 
 Calculated columns for segmentation:
-Age Group =
-SWITCH(
-    TRUE(),
-    'Data'[Age] <= 30, "18-30",
-    'Data'[Age] <= 40, "31-40",
-    'Data'[Age] <= 50, "41-50",
-    'Data'[Age] <= 60, "51-60",
-    "61+"
-)
-
-Member Status = IF('Data'[IsActiveMember] = 1, "Active", "Inactive")
-
 Dashboard Highlights
-![Dashboard Preview](dashboard_screenshot.png.png)
 Executive KPI Strip: Total Customers (10,000), Churned Customers, Overall Churn Rate (20.4%), and Total Deposits at Risk.
 
 Deposits at Risk & Churn Rate by Country: Combo chart highlighting Germany as the primary risk driver in both churn percentage and deposit exposure compared to France and Spain.
@@ -76,7 +63,7 @@ Project Structure
 │   └── 01_churn_analysis.sql       # Country, status, and age group aggregations
 ├── powerbi/
 │   └── churn_dashboard.pbix        # Interactive Power BI dashboard
-├── dashboard_screenshot.png.png        # Screenshot of the finished Power BI dashboard
+├── dashboard_screenshot.png        # Screenshot of the finished Power BI dashboard
 └── README.md
 
 How to View / Reproduce
@@ -85,14 +72,5 @@ Run the SQL scripts in sql/ against the 10,000-row dataset in SQLite to reproduc
 Open data/banking_churn.xlsx and inspect the Summary tab to verify Excel formulas against SQL outputs.
 
 Open powerbi/churn_dashboard.pbix in Power BI Desktop to interact with the live slicers and cross-filtered visuals.
-
-### Step 3: Link Your Dashboard Screenshot
-1. Rename the dashboard screenshot you already took to **`dashboard_screenshot.png`**.
-2. Put that screenshot in the **exact same folder** as your **`README.md`** file.
-   *(Because the content above already says `![Dashboard Preview](dashboard_screenshot.png.png)`, GitHub will automatically display your dashboard image inside the README when you upload them together!)*
-
-<ElicitationsGroup message="Let me know once your README.md is saved, or if you need help with the next step:">
-  <Elicitation label="It saved as README.md.txt" query="My file saved as README.md.txt instead of README.md—how do I fix it?"/>
-  <Elicitation label="Upload project to GitHub" query="I saved my README.md and screenshot! Walk me through uploading the project folder to GitHub step by step."/>
-  <Elicitation label="Organize my project folders" query="Help me check how to organize my data, sql, powerbi, and README files into clean folders before submitting."/>
-</ElicitationsGroup>
+4. Scroll down to `## Dashboard Highlights`—now you'll see `![Dashboard Preview](dashboard_screenshot.png)`. If your screenshot file has a different name, swap `dashboard_screenshot.png` inside the parentheses `()` for your exact filename or copied image link.
+5. Click the **Preview** tab at the top left of the editor to make sure both the text and image appear, then click the green **Commit changes...** button in the top right to save it.
