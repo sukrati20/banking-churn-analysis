@@ -50,6 +50,7 @@ SWITCH(
 Member Status = IF('Data'[IsActiveMember] = 1, "Active", "Inactive")
 
 Dashboard Highlights
+![Dashboard Preview](dashboard_screenshot.png.png)
 Executive KPI Strip: Total Customers (10,000), Churned Customers, Overall Churn Rate (20.4%), and Total Deposits at Risk.
 
 Deposits at Risk & Churn Rate by Country: Combo chart highlighting Germany as the primary risk driver in both churn percentage and deposit exposure compared to France and Spain.
