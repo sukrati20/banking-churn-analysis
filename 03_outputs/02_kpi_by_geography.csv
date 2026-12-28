@@ -1,0 +1,4 @@
+geography,total_customers,exited_customers,churn_rate_pct,total_deposits,deposits_lost,deposit_loss_rate_pct,deposit_share_pct
+Germany,2509,814,32.44,300402861.38,97973915.53,32.61,39.28
+France,5014,810,16.15,311332479.49,57666164.54,18.52,40.7
+Spain,2477,413,16.67,153123552.01,29948014.56,19.56,20.02
