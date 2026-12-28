@@ -50,25 +50,24 @@ SWITCH(
 Member Status = IF('Data'[IsActiveMember] = 1, "Active", "Inactive")
 
 Dashboard Highlights
-1.Executive KPI Strip: Total Customers (10,000), Churned Customers, Overall Churn Rate (20.4%), and Total Deposits at Risk.
+Executive KPI Strip: Total Customers (10,000), Churned Customers, Overall Churn Rate (20.4%), and Total Deposits at Risk.
 
-2.Deposits at Risk & Churn Rate by Country: Combo chart highlighting Germany as the primary risk driver in both churn percentage and deposit exposure compared to France and Spain.
+Deposits at Risk & Churn Rate by Country: Combo chart highlighting Germany as the primary risk driver in both churn percentage and deposit exposure compared to France and Spain.
 
-3.Churn Rate by Age Group: Column chart showing a sharp increase in attrition across middle-aged brackets (41–50 and 51–60).
+Churn Rate by Age Group: Column chart showing a sharp increase in attrition across middle-aged brackets (41–50 and 51–60).
 
-4.Active vs. Inactive Members: Side-by-side comparison showing that Inactive members churn at a significantly higher rate than Active members.
+Active vs. Inactive Members: Side-by-side comparison showing that Inactive members churn at a significantly higher rate than Active members.
 
-5.Interactive Slicers: Filter the entire report dynamically by Geography, Gender, and Member Status.
+Interactive Slicers: Filter the entire report dynamically by Geography, Gender, and Member Status.
 
 Key Findings & Recommendations
-1.Prioritize Germany for Retention Outreach: Germany drives the highest churn rate and deposit exposure. Focus targeted fee waivers, loyalty perks, and relationship-manager check-ins on high-balance German accounts to protect the largest pool of deposits at risk.
+Prioritize Germany for Retention Outreach: Germany drives the highest churn rate and deposit exposure. Focus targeted fee waivers, loyalty perks, and relationship-manager check-ins on high-balance German accounts to protect the largest pool of deposits at risk.
 
-2.Re-engage Inactive Members Early: Inactive customers churn at nearly double the rate of active customers. Build automated nudges (app engagement reminders, personalized product offers) before inactive customers drift into full attrition.
+Re-engage Inactive Members Early: Inactive customers churn at nearly double the rate of active customers. Build automated nudges (app engagement reminders, personalized product offers) before inactive customers drift into full attrition.
 
-3.Tailor Offers for Ages 41–60: Middle-aged cohorts show a sharp spike in attrition. Introduce mid-career financial planning, bundled banking benefits, and high-yield savings incentives designed for this segment.
+Tailor Offers for Ages 41–60: Middle-aged cohorts show a sharp spike in attrition. Introduce mid-career financial planning, bundled banking benefits, and high-yield savings incentives designed for this segment.
 
 Project Structure
-
 ├── data/
 │   └── banking_churn.xlsx          # Raw Data tab + verified Excel Summary tab
 ├── sql/
@@ -80,8 +79,11 @@ Project Structure
 └── README.md
 
 How to View / Reproduce
+Run the SQL scripts in sql/ against the 10,000-row dataset in SQLite to reproduce the baseline aggregations.
 
----
+Open data/banking_churn.xlsx and inspect the Summary tab to verify Excel formulas against SQL outputs.
+
+Open powerbi/churn_dashboard.pbix in Power BI Desktop to interact with the live slicers and cross-filtered visuals.
 
 ### Step 3: Link Your Dashboard Screenshot
 1. Rename the dashboard screenshot you already took to **`dashboard_screenshot.png`**.
